@@ -20,12 +20,12 @@
 
 <section id="ja" lang="ja">
 <h1>プライバシーポリシー(GigaPulse)</h1>
-<p class="updated">最終更新日: 2026年10月22日</p>
+<p class="updated">最終更新日: 2026年12月14日</p>
 
 <p>
 「GigaPulse」(以下「本アプリ」)は、開発者(以下「当方」)が提供する Android アプリです。
-モバイル通信量・CPU・メモリの使用状況をホーム画面のウィジェットやアプリ内で表示し、
-「メモリを解放」ボタンを備えています。本ポリシーは、本アプリにおける情報の取り扱いについて説明します。
+モバイル通信量・CPU・メモリの使用状況をホーム画面のウィジェットやアプリ内で表示します。
+本ポリシーは、本アプリにおける情報の取り扱いについて説明します。
 </p>
 
 <h2>1. 端末内で処理する情報</h2>
@@ -33,10 +33,23 @@
 本アプリは、Android の「使用状況へのアクセス」の許可を受けて、端末のモバイル通信量・Wi-Fi 通信量
 (端末全体およびアプリ別)とメモリの使用状況を取得します。アプリ別のランキングを表示するため、
 端末にインストールされているアプリの名前とアイコンを参照します。
+また、同じ「使用状況へのアクセス」で、アプリごとの最後に使った日を Android の使用履歴から読み、
+「しばらく使っていないアプリ」の一覧を作ります。一覧は画面に表示するだけで、保存も送信もしません。
+本アプリが、ほかのアプリを止めたり削除したりすることはありません。
+</p>
+<p>
+端末タブの「遅いときの点検」では、熱の状態・省電力モード・データセーバー・機内モード・接続の種類・
+インターネットに接続されているか(Android の判定を読むだけで、本アプリが通信して試すことはありません)・VPN の状態を
+端末内で読み取り、画面に表示します。点検の結果は保存も送信もしません。本アプリが端末の設定を変えることはありません。
+</p>
+<p>
+「相談用のカード」は、機種・Android の版・アプリの版・点検の結果と、ご自身が入力したメモを1つの文章にまとめるものです。
+通信量やアプリ名は入りません。文章は画面で中身をご確認いただいた後、ご自身が選んだ共有先のアプリ、またはメールアプリから送られます。
+本アプリが自分で送ることはありません(当方あてにメールで送られた場合の扱いは「8. お問い合わせ」をご覧ください)。
 </p>
 <p>
 これらの情報は<strong>すべてご利用の端末内でのみ処理</strong>され、当方のサーバーを含む外部へ
-<strong>送信されません</strong>。設定値(月間データ容量、請求期間の開始日、事前警告のしきい値、テーマ、
+<strong>送信されません</strong>。設定値(月間データ容量、請求期間の開始日、事前警告のしきい値、ギガの取り置き(日付と容量)、テーマ、
 ウィジェットの表示項目、PRO 購入状態のキャッシュなど)も端末内にのみ保存され、本アプリを
 アンインストールすると削除されます。
 </p>
@@ -46,13 +59,12 @@
 
 <h2>2. 権限の用途</h2>
 <ul>
-  <li><strong>使用状況へのアクセス</strong>: 通信量の集計(端末内でのみ処理します)</li>
+  <li><strong>使用状況へのアクセス</strong>: 通信量の集計と、しばらく使っていないアプリの一覧の作成(どちらも端末内でのみ処理します)</li>
   <li><strong>通知</strong>: 通信量が上限に近づいたとき・超えたときのお知らせ、ライブモード(任意)の表示</li>
-  <li><strong>バックグラウンドプロセスの終了</strong>: 「メモリを解放」ボタン。Android に、使用していないアプリのバックグラウンドプロセスの終了を依頼するものです。他のアプリの内容やデータにはアクセスしません。効果は一時的です</li>
   <li><strong>電話の状態(Android 9 以前のみ)</strong>: 通信量の集計に必要な加入者識別子の参照。外部へ送信せず、保存もしません</li>
   <li><strong>フォアグラウンドサービス</strong>: 任意のライブモード(初期設定ではオフ)で、現在の通信速度と通信量を通知に常時表示するために使用します</li>
   <li><strong>起動時の処理</strong>: 端末の再起動後に、ウィジェットの更新とライブモードを再開するために使用します</li>
-  <li><strong>インターネット・ネットワーク状態</strong>: 広告の表示とアプリ内課金の確認のために使用します。通信量などの計測結果の送信には使用しません</li>
+  <li><strong>インターネット・ネットワーク状態</strong>: 広告の表示とアプリ内課金の確認、遅いときの点検で接続の状態を端末内で読むために使用します。通信量などの計測結果や点検の結果の送信には使用しません</li>
 </ul>
 
 <h2>3. 広告(Google AdMob)</h2>
@@ -102,8 +114,8 @@ PRO 版の購入は Google Play を通じて処理されます。クレジット
 メールアドレス: yutti0726@gmail.com
 </p>
 <p>
-メールでのお問い合わせ・ご意見（アプリの設定の「ご意見・不具合を送る」から送られたものを含みます）で受け取った情報
-（メールアドレス、本文に含まれるアプリの版・端末の機種・Android の版・言語など）は、回答と不具合の調査のためにだけ使います。
+メールでのお問い合わせ・ご意見（アプリの設定の「ご意見・不具合を送る」や、端末タブの「相談用のカード」の「メールで相談」から送られたものを含みます）で受け取った情報
+（メールアドレス、本文に含まれるアプリの版・端末の機種・Android の版・言語、相談用のカードの点検の結果とメモなど）は、回答と不具合の調査のためにだけ使います。
 </p>
 </section>
 
@@ -111,11 +123,11 @@ PRO 版の購入は Google Play を通じて処理されます。クレジット
 
 <section id="en" lang="en">
 <h1>Privacy Policy (GigaPulse)</h1>
-<p class="updated">Last updated: October 22, 2026</p>
+<p class="updated">Last updated: December 14, 2026</p>
 
 <p>
 "GigaPulse" (the "App") is an Android app provided by the developer ("we"). It shows your mobile data
-usage, CPU and memory on a home-screen widget and inside the app, and has a "Free up memory" button.
+usage, CPU and memory on a home-screen widget and inside the app.
 This policy explains how the App handles information.
 </p>
 
@@ -124,10 +136,23 @@ This policy explains how the App handles information.
 With your permission ("Usage access"), the App reads your device's mobile and Wi-Fi data totals
 (device-wide and per app) and memory status. To show the per-app ranking, it looks up the names and icons of
 the apps installed on your device.
+With the same "Usage access" permission, the App reads from Android's usage history the last day each app was used,
+to show a list of apps not used for a while. The list is only shown on screen; it is not stored or sent.
+The App never stops or removes other apps.
+</p>
+<p>
+The slowness check in the Device tab reads, on your device, the heat status, battery saver, Data Saver, airplane mode,
+connection type, whether you are connected to the internet (the App only reads Android's own status and does not test the
+connection itself) and VPN, and shows them on screen. The results are not stored or sent. The App does not change your settings.
+</p>
+<p>
+The consultation card puts your device model, Android version, app version, the check results and the note you type into one text.
+Data usage figures and app names are not included. After you review the text on screen, it is sent only through the sharing
+app or e-mail app you choose. The App never sends it by itself (for e-mails sent to us, see "8. Contact").
 </p>
 <p>
 All of this is processed <strong>only on your device</strong> and is <strong>never sent</strong> to us or
-to any server. Settings (monthly allowance, billing-cycle day, early-warning threshold, theme, widget items,
+to any server. Settings (monthly allowance, billing-cycle day, early-warning threshold, data set aside (dates and amounts), theme, widget items,
 and a cached PRO purchase state) are stored only on your device and are deleted when you uninstall the App.
 </p>
 <p>
@@ -136,13 +161,12 @@ The App never sends your personal information to us, and we do not collect or ho
 
 <h2>2. Why the App needs each permission</h2>
 <ul>
-  <li><strong>Usage access</strong>: to total your data usage (processed on the device only)</li>
+  <li><strong>Usage access</strong>: to total your data usage and to list apps not used for a while (both processed on the device only)</li>
   <li><strong>Notifications</strong>: to tell you when you approach or exceed your limit, and for the optional Live mode</li>
-  <li><strong>Kill background processes</strong>: for the "Free up memory" button, which asks Android to end the background processes of apps you are not using. It does not access other apps' content or data, and its effect is temporary</li>
   <li><strong>Phone state (Android 9 and below only)</strong>: to look up the subscriber ID needed for data totals. It is not sent anywhere and not stored</li>
   <li><strong>Foreground service</strong>: for the optional Live mode (off by default), which shows your current speed and usage in a persistent notification</li>
   <li><strong>Run at startup</strong>: to resume widget updates and Live mode after your device restarts</li>
-  <li><strong>Internet and network state</strong>: to show ads and check in-app purchases. It is not used to send your usage data</li>
+  <li><strong>Internet and network state</strong>: to show ads, check in-app purchases, and read the connection status on your device for the slowness check. It is not used to send your usage data or check results</li>
 </ul>
 
 <h2>3. Ads (Google AdMob)</h2>
@@ -192,9 +216,9 @@ Email: yutti0726@gmail.com
 </p>
 <p>
 Information we receive in e-mails you send us with questions or feedback (including those sent from
-"Send feedback / report a problem" in the App's Settings), such as your e-mail address and the app version,
-device model, Android version and language included in the message, is used only to reply to you and to
-investigate problems.
+"Send feedback / report a problem" in the App's Settings or "E-mail us" on the consultation card in the Device tab), such as your
+e-mail address, the app version, device model, Android version and language, and the check results and note from the consultation card,
+is used only to reply to you and to investigate problems.
 </p>
 </section>
 
